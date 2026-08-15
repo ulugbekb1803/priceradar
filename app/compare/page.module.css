@@ -1,0 +1,58 @@
+.head { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; margin-bottom: 24px; flex-wrap: wrap; }
+.title { font-size: 27px; margin-top: 8px; }
+
+.emptyTitle { font-size: 24px; margin-bottom: 10px; }
+.emptyText { color: var(--text-dim); max-width: 420px; margin: 0 auto 22px; line-height: 1.5; }
+
+.tableWrap {
+  overflow-x: auto;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-l);
+  background: var(--bg-card);
+}
+
+.table { border-collapse: collapse; width: 100%; min-width: 640px; }
+
+.rowLabelCol { width: 160px; }
+.productCol {
+  min-width: 200px;
+  padding: 20px 16px;
+  text-align: center;
+  position: relative;
+  border-left: 1px solid var(--border-soft);
+  vertical-align: top;
+}
+.removeBtn {
+  position: absolute; top: 8px; right: 8px;
+  width: 24px; height: 24px; border-radius: 50%;
+  background: rgba(255,255,255,0.05); border: 1px solid var(--border);
+  color: var(--text-dim); font-size: 11px;
+}
+.removeBtn:hover { color: var(--danger); border-color: var(--danger); }
+
+.thumb { width: 88px; height: 88px; object-fit: cover; border-radius: 12px; margin: 0 auto 10px; }
+.productName {
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+  font-size: 13.5px; font-weight: 600; margin-bottom: 8px; min-height: 36px;
+}
+.favIcon { background: none; border: none; font-size: 12px; color: var(--text-faint); }
+.favIcon:hover { color: var(--alert); }
+
+.rowLabel {
+  padding: 14px 16px;
+  font-size: 12.5px;
+  color: var(--text-faint);
+  border-top: 1px solid var(--border-soft);
+  white-space: nowrap;
+}
+.cell, .priceCell {
+  padding: 14px 16px;
+  text-align: center;
+  font-size: 13.5px;
+  border-top: 1px solid var(--border-soft);
+  border-left: 1px solid var(--border-soft);
+}
+.priceRow { background: rgba(0,230,168,0.03); }
+.priceCell { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+.price { font-family: var(--font-mono); font-weight: 600; }
+.priceWin { font-family: var(--font-mono); font-weight: 700; color: var(--signal); font-size: 15px; }
